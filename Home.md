@@ -10,7 +10,7 @@ ParsIMoS is free software (Apache open-source licensed) for high-throughput inpu
 
 ParsIMoS is coded as cross-platform software (.exe for Windows 64-bit, .app for MacOS and a Unix executable file) in [Lazarus](https://www.lazarus-ide.org/) (Free Pascal) with graphical user interface.
 
-A complete tutorial [(for v.6.1.3)](https://github.com/JeanRNH/ParsIMoS/blob/master/ParsIMoS%20v.6.1.3.0%20Tutorial.pdf) is available in the repository.
+A complete [Tutorial](https://github.com/JeanRNH/ParsIMoS/tree/master/Tutorial) is available in the repository.
 
 For troubleshooting, please write to one of the authors or to parsimos@outlook.com
 
